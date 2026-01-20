@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <base href="$FLUTTER_BASE_HREF">
+
+  <meta charset="UTF-8">
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <meta name="description" content="A new Flutter project.">
+
+  <!-- iOS meta tags & icons -->
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="apple-mobile-web-app-title" content="nanochat">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="favicon.png"/>
+
+  <title>nanochat</title>
+  <link rel="manifest" href="manifest.json">
+
+  <!-- ==================== FORCE CANVASKIT RENDERER (Fixes BackdropFilter blur) ==================== -->
+  <script>
+    // This MUST come BEFORE flutter.js or flutter_bootstrap.js
+    window.flutterWebRenderer = "canvaskit";
+    // Optional: Use auto as fallback (but canvaskit is better for visual effects)
+    // window.flutterWebRenderer = "auto";
+  </script>
+
+  <!-- ==================== SUPABASE INITIALIZATION ==================== -->
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script>
+    const SUPABASE_URL = "https://xkvgrngwwopyxsphawxx.supabase.co";
+    const SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Inhrdmdybmd3d29weXhzcGhhd3h4Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NTQ5ODQ2ODksImV4cCI6MjA3MDU2MDY4OX0.uNw7vJsIFXpoztoqK0RIqXZkut1ZA212DuSyyQA3QxY";
+
+    const supabase = window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
+
+    // Optional: Log session on load (useful for debugging)
+    supabase.auth.getSession().then(({ data }) => {
+      console.log("Supabase session:", data.session);
+    });
+
+    // Make supabase globally available if needed in Dart via JS interop
+    window.supabaseClient = supabase;
+  </script>
+
+  <!-- ==================== RELAXED CSP FOR CANVASKIT + SUPABASE ==================== -->
+  <meta http-equiv="Content-Security-Policy"
+        content="
+          default-src 'self' blob: data:;
+          script-src 'self' 'unsafe-inline' 'unsafe-eval' https://cdn.jsdelivr.net https://www.gstatic.com;
+          style-src 'self' 'unsafe-inline' https://fonts.googleapis.com;
+          connect-src 'self' https://*.supabase.co wss://*.supabase.co https://www.gstatic.com;
+          img-src 'self' blob: data: https:;
+          font-src 'self' data: https://fonts.gstatic.com;
+          worker-src 'self' blob:;
+          frame-src 'self' https://*.supabase.co;
+          child-src 'self' blob:;
+        ">
+</head>
+<body>
+  <!-- Flutter Bootstrap Script (new Flutter 3.24+ style) -->
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>
