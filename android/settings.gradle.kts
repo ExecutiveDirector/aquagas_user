@@ -19,7 +19,11 @@ pluginManagement {
 plugins {
     id("dev.flutter.flutter-plugin-loader") version "1.0.0"
     id("com.android.application") version "8.7.0" apply false
+<<<<<<< HEAD
     id("org.jetbrains.kotlin.android") version "2.0.21" apply false
+=======
+    id("org.jetbrains.kotlin.android") version "1.8.22" apply false
+>>>>>>> dbe1932302fec61d0584771121df4fb954714104
 }
 
 include(":app")

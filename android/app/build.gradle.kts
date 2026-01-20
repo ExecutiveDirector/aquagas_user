@@ -7,8 +7,13 @@ plugins {
 
 android {
     namespace = "com.example.aquagas"
+<<<<<<< HEAD
     compileSdk = 35 // Explicitly set
     ndkVersion = "27.0.12077973" // Force correct NDK version
+=======
+    compileSdk = flutter.compileSdkVersion
+    ndkVersion = flutter.ndkVersion
+>>>>>>> dbe1932302fec61d0584771121df4fb954714104
 
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_11
@@ -25,7 +30,11 @@ android {
         // You can update the following values to match your application needs.
         // For more information, see: https://flutter.dev/to/review-gradle-config.
         minSdk = 23
+<<<<<<< HEAD
         targetSdk = 34 // Explicitly set
+=======
+        targetSdk = flutter.targetSdkVersion
+>>>>>>> dbe1932302fec61d0584771121df4fb954714104
         versionCode = flutter.versionCode
         versionName = flutter.versionName
     }

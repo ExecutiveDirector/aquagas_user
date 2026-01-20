@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 The provided code for the AquaGas Flutter application (covering `main.dart`, `home_page.dart`, `complete_profile_screen.dart`, and `product.dart`) implements a gas delivery app with Firebase Authentication, Supabase for data storage, and geolocation-based features. Below is a comprehensive list of features, derived from the code and aligned with the requirements (dynamic vendor/product fetching, automatic distance updates, radius slider, vendor-grouped display, no brands section). The analysis respects the current time (05:25 PM EAT, August 14, 2025) and integrates with the provided artifacts.
 
 ### Features in the Code
@@ -243,3 +244,24 @@ If you need further details, specific feature expansions (e.g., implementing `Ca
 - Code for `SignInScreen`, `SignUpScreen`, or other referenced screens if errors occur.
 
 This covers all features in the provided code, aligned with your requirements. Let me know if you need clarification or additional support!
+=======
+# aquagas
+
+A new Flutter project created with FlutLab - https://flutlab.io
+
+## Getting Started
+
+A few resources to get you started if this is your first Flutter project:
+
+- https://flutter.dev/docs/get-started/codelab
+- https://flutter.dev/docs/cookbook
+
+For help getting started with Flutter, view our
+https://flutter.dev/docs, which offers tutorials,
+samples, guidance on mobile development, and a full API reference.
+
+## Getting Started: FlutLab - Flutter Online IDE
+
+- How to use FlutLab? Please, view our https://flutlab.io/docs
+- Join the discussion and conversation on https://flutlab.io/residents
+>>>>>>> dbe1932302fec61d0584771121df4fb954714104
